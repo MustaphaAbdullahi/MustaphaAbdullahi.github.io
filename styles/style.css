@@ -1,0 +1,40 @@
+html {
+  font-family: "Finlandica Headline", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+
+  background-color: #041a22d8;
+}
+h1 {
+  font-size: 64px;
+  text-align: center;
+}
+
+p,
+li {
+  font-size: 16px;
+  line-height: 2;
+  letter-spacing: 1px;
+}
+body {
+  width: 600px;
+  margin: 0 auto;
+  background-color: #282e2ae3;
+  padding: 0 20px 20px 20px;
+  border: 5px solid rgba(87, 85, 85, 0.308);
+}
+h1 {
+  margin: 0;
+  padding: 20px 0;
+  color: #053d63d2;
+  text-shadow: 3px 3px 1px rgb(39, 25, 25);
+}
+img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+}
+.done {
+  color: beige;
+  text-decoration: line-through solid brown 2px;
+}
